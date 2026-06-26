@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Lotes</title>
+
+    <link rel="stylesheet" href="./css/style_lote.css">
+
+    <script type="module" src="./js/script_lote.js" defer></script>
+
+</head>
+
+<body>
+
+<div id="geral">
+
+    <h3>Cadastro de Lotes</h3>
+
+    <hr>
+
+    <form id="formLote">
+
+        <h3>Dados do Lote</h3>
+
+        <label for="descricao">Descrição (Quadra e Lote)</label>
+        <input type="text" id="descricao" name="descricao" required>
+
+        <br><br>
+
+        <label for="comprimento">Comprimento (m)</label>
+        <input type="number" id="comprimento" name="comprimento" required>
+
+        <br><br>
+
+        <label for="largura">Largura (m)</label>
+        <input type="number" id="largura" name="largura" required>
+
+        <br><br>
+
+        <button type="submit">
+            Adicionar
+        </button>
+
+        <button type="reset">
+            Limpar
+        </button>
+
+    </form>
+
+    <hr>
+
+    <h3>Lotes cadastrados</h3>
+
+    <div id="listaLotes"></div>
+
+</div>
+
+</body>
+
+</html>
